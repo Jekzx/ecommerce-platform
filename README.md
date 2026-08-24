@@ -11,10 +11,13 @@
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/DEMO_ONLINE-ACESSAR_APLICAÇÃO-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://ecommerce-platform-beta-lyart.vercel.app/)
 
 <p align="center">
   <strong>Plataforma moderna de comércio eletrônico com arquitetura Full-Stack, design system luxuoso (Dark Mode Glassmorphism), carrinho lateral reativo com Zustand, fluxo de checkout com simulação de PIX & Cartão, e painel administrativo completo para gestão de produtos e pedidos.</strong>
 </p>
+
+### 🔗 **[👉 Clique aqui para acessar a demonstração ao vivo (Live Demo)](https://ecommerce-platform-beta-lyart.vercel.app/)**
 
 </div>
 
