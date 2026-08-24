@@ -136,9 +136,11 @@ npm run dev
 
 ---
 
-## ☁️ Como Fazer Deploy na Vercel
+## ☁️ Deploy na Vercel & Demonstração Online
 
-O projeto já está 100% configurado para a Vercel através dos arquivos `vercel.json` e `.gitignore`.
+> 🚀 **Aplicação publicada em produção:** [https://ecommerce-platform-beta-lyart.vercel.app/](https://ecommerce-platform-beta-lyart.vercel.app/)
+
+O projeto está 100% configurado para a Vercel através dos arquivos `vercel.json` e `.gitignore`.
 
 ### Opção 1: Importar Diretamente do GitHub (Recomendado)
 1. Suba o repositório para o seu **GitHub**.
